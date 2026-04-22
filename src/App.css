@@ -1,3 +1,13 @@
+.iconButton{ 
+  transition: all 0.2s !important;
+}
+.iconButton:hover{
+  color: #8e8f94 !important;
+
+  box-shadow: 0px 7px 7px rgba(0,0,0,0.4);
+}
+
+
 .App {
   text-align: center;
 }
