@@ -10,7 +10,11 @@ export default function Todo() {
             marginTop: "10px"
         }} >
             <CardContent>
-                <Grid container spacing={2} direction="row">
+                <Grid container spacing={2} direction="row"
+                    style={{
+                        justifyContent: "space-around"
+                    }}
+                >
                     <Grid item xs={8} >
                         <Typography variant='h5' sx={{ textAlign: "right" }} >
                             المهمة الاولى
@@ -26,7 +30,8 @@ export default function Todo() {
                             alignItems: "center",
                             justifyContent: "space-around",
                             backgroundColor: "white",
-                            textAlign:"left"
+                            textAlign:"left",
+                            width: "200px",
                         }}>
 
                         <IconButton className="iconButton" aria-label="delete" size="small" style={{
